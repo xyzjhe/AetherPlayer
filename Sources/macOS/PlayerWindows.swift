@@ -41,6 +41,7 @@ final class PlayerSession {
     }
 
     func attach(_ window: NSWindow) {
+        FullScreenTransition.install(on: window)
         guard self.window !== window else { return }
         self.window = window
         observers.forEach(NotificationCenter.default.removeObserver)
@@ -60,6 +61,8 @@ final class PlayerSession {
     }
 
     private func becameKey() {
+        // attach can run before SwiftUI has given the window its delegate.
+        if let window { FullScreenTransition.install(on: window) }
         PlayerWindowRegistry.shared.activate(self)
         model.claimNowPlaying()
     }
