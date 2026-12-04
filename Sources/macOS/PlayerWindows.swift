@@ -61,6 +61,8 @@ final class PlayerSession {
     }
 
     private func becameKey() {
+        // attach can run before SwiftUI has given the window its delegate.
+        if let window { FullScreenTransition.install(on: window) }
         PlayerWindowRegistry.shared.activate(self)
         model.claimNowPlaying()
     }
