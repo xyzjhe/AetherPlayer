@@ -41,6 +41,7 @@ final class PlayerSession {
     }
 
     func attach(_ window: NSWindow) {
+        FullScreenTransition.install(on: window)
         guard self.window !== window else { return }
         self.window = window
         observers.forEach(NotificationCenter.default.removeObserver)

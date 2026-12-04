@@ -216,6 +216,7 @@
 		B6EA54D2D1F98944E82DC58F /* AudioBridgeSetting.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC31EBBE29A268103D9A5920 /* AudioBridgeSetting.swift */; };
 		B9C9C3C233AFAF10B11F38C1 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 87C1DCC1501EA7C522D49D50 /* Localizable.xcstrings */; };
 		B9E22158D68355A5770250B8 /* PlayerSystemVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCE35CB3815E68298357E951 /* PlayerSystemVolume.swift */; };
+		BA3025CE8705575350760581 /* FullScreenTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = D231D9EDB40335BFA7A83893 /* FullScreenTransition.swift */; };
 		BB10656AAB0F86864E0C53D5 /* RecentsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6830DEE6BFE30DE2D65F8E30 /* RecentsStore.swift */; };
 		BB2BF88F1F891BF28137C3C6 /* RecentsThumbnailProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0321F9F3D323D122E187C9A /* RecentsThumbnailProvider.swift */; };
 		BB74C74B325DF1DA749C315B /* DiagnosticsShare.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88614C58863F2A689AE18769 /* DiagnosticsShare.swift */; };
@@ -239,6 +240,7 @@
 		CC7D4CABA08B10B297B5D969 /* BitmapSubtitleRenderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3549B6D73A01C890D912C13C /* BitmapSubtitleRenderTests.swift */; };
 		CDBEA67B7831BEF45F6ED576 /* PlayerTouchInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 462B46AD9B4539E1EB94945C /* PlayerTouchInput.swift */; };
 		CF045248177D9E553A854F5A /* TransportBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3FBB8A2D4A77E2E70F5402 /* TransportBar.swift */; };
+		D052E69F325167C620957C51 /* FullScreenTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = D231D9EDB40335BFA7A83893 /* FullScreenTransition.swift */; };
 		D17A9DA48D61429D98305FE6 /* LicenseText-ISC-libass.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8259CDF81F750CA5F89DC1DA /* LicenseText-ISC-libass.txt */; };
 		D2C20350B8B7E85AA8AC1C25 /* AboutPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05352A7B9C4730E2161FD191 /* AboutPanel.swift */; };
 		D3F947C824B8EFAEDCA09DEB /* PlayerNotice.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F5056ABE0BDA7B6FE25826 /* PlayerNotice.swift */; };
@@ -428,6 +430,7 @@
 		CE2DDBBBB6312540B5B08CCF /* PlayerGestureCatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerGestureCatcher.swift; sourceTree = "<group>"; };
 		CF9ACE200E4FCF252E69C38E /* SnapshotSaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotSaver.swift; sourceTree = "<group>"; };
 		D17295E22783B1BF2B378C1D /* PlatformImageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformImageTests.swift; sourceTree = "<group>"; };
+		D231D9EDB40335BFA7A83893 /* FullScreenTransition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullScreenTransition.swift; sourceTree = "<group>"; };
 		D2588343DEF8BDD7262D38D0 /* TracksPopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TracksPopover.swift; sourceTree = "<group>"; };
 		D308DF8EED2CD12AA25B21BE /* Updater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Updater.swift; sourceTree = "<group>"; };
 		D4130159564E3CD1A260D74B /* XCallbackURL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCallbackURL.swift; sourceTree = "<group>"; };
@@ -675,6 +678,7 @@
 				05352A7B9C4730E2161FD191 /* AboutPanel.swift */,
 				0044E627C4FAE4B1B16C2D88 /* AetherPlayerApp.swift */,
 				D60A607F4CA0C12B40ADC2ED /* AppDelegate.swift */,
+				D231D9EDB40335BFA7A83893 /* FullScreenTransition.swift */,
 				A66F10A1F1283751C08E3AED /* PlayerWindows.swift */,
 				D308DF8EED2CD12AA25B21BE /* Updater.swift */,
 				F3B0453CFEB78555F950B7BD /* FrameExtraction */,
@@ -1136,6 +1140,7 @@
 				5E65582A7608F355C9DAF31B /* EmptyStateView.swift in Sources */,
 				7BEC8DDC70BB8A975173C112 /* ForegroundReloadGate.swift in Sources */,
 				A17DF2841B401D645BE53AA5 /* FrameHelpers.swift in Sources */,
+				D052E69F325167C620957C51 /* FullScreenTransition.swift in Sources */,
 				704103415097E7CEB5494EB3 /* KeyCatcherView.swift in Sources */,
 				64CD5A66FB004F900223E6EE /* LibraryFiles.swift in Sources */,
 				935C816BF81C602613854D26 /* LicensesView.swift in Sources */,
@@ -1207,6 +1212,7 @@
 				C3F61046316EFB1DB8E4756B /* EmptyStateView.swift in Sources */,
 				781EEB5CE48C1BC497AC4BF7 /* ForegroundReloadGate.swift in Sources */,
 				2CD508BDC3CED7F4DCD3C12F /* FrameHelpers.swift in Sources */,
+				BA3025CE8705575350760581 /* FullScreenTransition.swift in Sources */,
 				B4709F3CF66CCD1E5604C00A /* KeyCatcherView.swift in Sources */,
 				3D1156E59450D9C0A5F84ACC /* LibraryFiles.swift in Sources */,
 				98BEADC3630E7C446CC51080 /* LicensesView.swift in Sources */,
